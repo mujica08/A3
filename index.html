@@ -1,0 +1,134 @@
+<!-- ==================================================
+Student Name: Daniel Mujica
+Course: CS 04305 – Web Programming
+Assignment: A1 – Intro to HTML
+Instructor: Professor Marquise Pullen
+Date: 01/25/2026
+Honor Statement: I certify that this submission is my own original work and complies with the academic integrity policies of this course.
+Assistance Disclosure: None
+================================================== -->
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Daniel Mujica - Profile</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="page-container">
+
+<header>
+  <h1 class="full-name">Daniel Mujica</h1>
+  <p class="personal-statement">
+    Hello, I am a computer science major, and I can't wait to expand my knowledge on this new topic. I have no previous experience with web programming.
+  </p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>
+    I am passionate about exercising every single day. I recently have been doing a lot of different races like Marathons, Triathlons, 5ks. My goal is to learn as much as I can about web programming and maybe a career in web development if I end up liking it.
+  </p>
+  <img src="https://media.invisioncic.com/z328913/monthly_2020_06/pikachu.thumb.gif.d21e0f853dbf54f16dd4b646885e9acb.gif" 
+       class="profile-pic" alt="Profile picture">
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <ul>
+    <li><span style="font-size:20px;">&#9755;</span> Problem Solving</li>
+    <li><span style="font-size:20px;">&#9755;</span> Collaboration</li>
+    <li><span style="font-size:20px;">&#9755;</span> Learning Agility</li>
+    <li><span style="font-size:20px;">&#9755;</span> Patience</li>
+    <li><span style="font-size:20px;">&#9755;</span> Active Listener</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <p>
+    I am currently on my last semester! I will be taking Senior Project over the summer, but I am excited to graduate.
+  </p>
+  <table>
+    <tr class="highlight">
+      <th>Race Name</th>
+      <th>Year</th>
+    </tr>
+    <tr>
+      <td>Ac Marathon</td>
+      <td>2024</td>
+    </tr>
+    <tr>
+      <td>Mudhen 5k</td>
+      <td>2025</td>
+    </tr>
+	<tr>
+	<td>Pinch The Grynch 5k</td>
+	<td>2025</td>
+	</tr>
+    <tr>
+      <td>Escape the Cape Triathlon</td>
+      <td>2025</td>
+    </tr>
+    <tr>
+      <td>1/2 Marathon Crest</td>
+      <td>2025</td>
+    </tr>
+    <tr class="highlight">
+      <td>1/2 Marathon Wildwood</td>
+      <td>2025</td>
+    </tr>
+  </table>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>
+    Email: <a href="mailto:mujica46@students.rowan.edu">mujica46@students.rowan.edu</a><br>
+    Phone: <a href="tel:6095217260">(609) 521-7260</a>
+  </p>
+</section>
+
+<section>
+  <h2>Contact Me</h2>
+  <form action="#" method="post">
+    <label for="firstName">First Name:</label>
+    <input type="text" id="firstName" name="firstName" required><br><br>
+
+    <label for="lastName">Last Name:</label>
+    <input type="text" id="lastName" name="lastName" required><br><br>
+
+    <label for="email">Enter Email:</label>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="phone">Phone (cell):</label>
+    <input type="tel" id="phone" name="phone"><br><br>
+
+    <label for="reason">Reason for Contact:</label>
+    <select id="reason" name="reason">
+      <option value="question">Question</option>
+      <option value="feedback">Feedback</option>
+      <option value="other">Other</option>
+    </select><br><br>
+
+    <label>Preferred Contact Method:</label>
+    <input type="radio" id="contact_email" name="contact_method" value="email">
+    <label for="contact_email">Email</label>
+    <input type="radio" id="contact_phone" name="contact_method" value="phone">
+    <label for="contact_phone">Phone</label><br><br>
+
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>©2026 Daniel Mujica</p>
+</footer>
+
+</div>
+</body>
+</html>
